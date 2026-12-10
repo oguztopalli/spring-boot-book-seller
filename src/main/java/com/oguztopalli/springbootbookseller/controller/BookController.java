@@ -1,7 +1,6 @@
 package com.oguztopalli.springbootbookseller.controller;
 
 import com.oguztopalli.springbootbookseller.model.Book;
-import com.oguztopalli.springbootbookseller.model.User;
 import com.oguztopalli.springbootbookseller.service.IBookService;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.http.HttpStatus;
