@@ -2,7 +2,6 @@ package com.oguztopalli.springbootbookseller.controller;
 
 
 import com.oguztopalli.springbootbookseller.model.PurchaseHistory;
-import com.oguztopalli.springbootbookseller.model.User;
 import com.oguztopalli.springbootbookseller.security.UserPrincipal;
 import com.oguztopalli.springbootbookseller.service.IPurchaseHistoryService;
 import org.springframework.beans.factory.annotation.Autowired;
@@ -13,7 +12,7 @@ import org.springframework.web.bind.annotation.*;
 
 @RestController
 @RequestMapping("api/purchase-history")
-public class PurhaseHistoryController {
+public class PurchaseHistoryController {
 
     @Autowired
     private IPurchaseHistoryService purchaseHistoryService;
